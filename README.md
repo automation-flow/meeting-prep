@@ -15,12 +15,17 @@ packaged so you can run it yourself. It's part of the
 - `template/client-profile-template.docx` — the Word template the agent fills. Eight sections,
   ready for your own logo.
 - `example/client-profile-example.md` — an illustrative filled-in profile (fictional company) so
-  you can see what "good" looks like.
+  you can see what "good" looks like. Shown as Markdown for readability; the agent itself emits a `.docx`.
 
 ## How to run it
 
 You need an AI coding agent that can browse the web and your logged-in LinkedIn (for example,
 Claude Code with a browser connector). Two ways:
+
+```bash
+git clone https://github.com/automation-flow/meeting-prep
+cd meeting-prep
+```
 
 **Paste it.** Open `meeting-prep.md`, paste it to your agent, and give it a name + company:
 *"prep a meeting with Jane Doe at Acme Corp"*.
